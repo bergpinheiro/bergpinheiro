@@ -5,7 +5,7 @@
 ### Dev · Fundador da [Weblooks](https://weblooks.com.br)
 
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/5585991203123)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/berg-pinheiro/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bergpinheirolima/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:lindenberg@weblooks.com.br)
 [![Weblooks](https://img.shields.io/badge/Weblooks-00E676?style=for-the-badge&logo=vercel&logoColor=black)](https://weblooks.com.br)
 
